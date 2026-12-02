@@ -1,7 +1,7 @@
 {
   "name": "architect-skills",
-  "version": "1.1.0",
-  "description": "29 specialized Claude Code skills for building architecture. Core 18 skills cover design theory, building programming, concept design, building typology, spatial planning, envelope design, structural systems, MEP services, daylighting, materials, building codes, accessibility, fire safety, acoustics, building-scale sustainability, and construction documentation. Country-specific dossiers (v1.1.0) provide clause-level regulatory precision for 10 priority jurisdictions: India (NBC 2016, ECBC, IS codes, state DCRs), UAE (Dubai Building Code 2021, ADIBC, UAE FLS Code 2018, Estidama, Al Sa'fat), Saudi Arabia (SBC 201-1001, Mostadamah, NEOM/Royal Commission jurisdictions), USA (IBC 2024, IECC 2024, NFPA 101, ADA 2010, ASCE 7-22, state amendments incl. CA Title 24, NYC, FL HVHZ), UK (Building Regulations 2010 + Approved Documents A-S, Building Safety Act 2022, BSR/HRB, Scotland/Wales/NI), Germany (MBO + 16 LBOs, GEG 2023, DIN 18040/4109/4108, Eurocode NAs), Singapore (BCA Building Control Act, SCDF Fire Code 2018, Green Mark 2021, URA Master Plan), Japan (Building Standards Act, two-level seismic design, Sho-Energy Ho 2015, Heart Building Law, AIJ standards, BCJ evaluation), China (GB 50352-2019, GB 50016-2014, GB 50011-2010, JGJ residential energy codes, DB local supplements, sunlight rights), Australia (NCC 2022 Vol 1-3, AS/NZS 1170 series, AS 1428.1-2021, NatHERS 7-star, state planning systems). Geographic-foundations skill auto-detects jurisdiction and routes to the correct country dossier. References 50+ architects and theorists, IBC/Eurocodes/ASCE/ASHRAE/ADA/NFPA/ISO standards, sustainability frameworks (LEED, BREEAM, Passive House, DGNB, CASBEE, Green Mark, Green Star, NABERS, Mostadamah, Estidama, GRIHA, IGBC). Includes 7 Python calculators.",
+  "version": "1.2.0",
+  "description": "30 specialized Claude Code skills for building architecture. Core 18 skills cover design theory, building programming, concept design, building typology, spatial planning, envelope design, structural systems, MEP services, daylighting, materials, building codes, accessibility, fire safety, acoustics, building-scale sustainability, and construction documentation. Country-specific dossiers (v1.1.0) provide clause-level regulatory precision for 11 priority jurisdictions: India (NBC 2016, ECBC, IS codes, state DCRs), UAE (Dubai Building Code 2021, ADIBC, UAE FLS Code 2018, Estidama, Al Sa'fat), Saudi Arabia (SBC 201-1001, Mostadamah, NEOM/Royal Commission jurisdictions), USA (IBC 2024, IECC 2024, NFPA 101, ADA 2010, ASCE 7-22, state amendments incl. CA Title 24, NYC, FL HVHZ), UK (Building Regulations 2010 + Approved Documents A-S, Building Safety Act 2022, BSR/HRB, Scotland/Wales/NI), Germany (MBO + 16 LBOs, GEG 2023, DIN 18040/4109/4108, Eurocode NAs), Singapore (BCA Building Control Act, SCDF Fire Code 2018, Green Mark 2021, URA Master Plan), Japan (Building Standards Act, two-level seismic design, Sho-Energy Ho 2015, Heart Building Law, AIJ standards, BCJ evaluation), China (GB 50352-2019, GB 50016-2014, GB 50011-2010, JGJ residential energy codes, DB local supplements, sunlight rights), Australia (NCC 2022 Vol 1-3, AS/NZS 1170 series, AS 1428.1-2021, NatHERS 7-star, state planning systems), Brazil (ABNT NBR 15575, NBR 9050, NBR 9077:2025, state Corpo de Bombeiros ITs, NBR 6118/8800/6123, NBR 15220-3:2024, PBE Edifica, municipal Codigo de Obras). Geographic-foundations skill auto-detects jurisdiction and routes to the correct country dossier. References 50+ architects and theorists, IBC/Eurocodes/ASCE/ASHRAE/ADA/NFPA/ISO standards, sustainability frameworks (LEED, BREEAM, Passive House, DGNB, CASBEE, Green Mark, Green Star, NABERS, Mostadamah, Estidama, GRIHA, IGBC). Includes 7 Python calculators.",
   "author": {
     "name": "Abhinav Bhardwaj",
     "copyright": "Copyright (c) 2026 Abhinav Bhardwaj. All rights reserved."
@@ -66,6 +66,14 @@
     "NatHERS",
     "Green-Star",
     "regulatory-compliance",
-    "code-compliance"
+    "code-compliance",
+    "Brazil",
+    "Brasil",
+    "ABNT",
+    "NBR",
+    "NBR-9050",
+    "NBR-15575",
+    "PBE-Edifica",
+    "Corpo-de-Bombeiros"
   ]
 }

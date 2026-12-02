@@ -470,8 +470,8 @@ When the architect-foundations layer activates, route the user's query to the ap
 ### 6.0 Geographic Pre-Routing
 
 **Before** routing to topical skills, check for **geographic context** signals:
-- Country name, city name, currency cue, or country-specific code reference (NBC India, ECBC, IBC, Approved Documents, DIN, GB 50016, NCC, SBC, UAE FLS, etc.)
-- If detected --> **load `geographic-foundations` first**, which then loads the relevant `country-<x>` dossier (India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, Australia)
+- Country name, city name, currency cue, or country-specific code reference (NBC India, ECBC, IBC, Approved Documents, DIN, GB 50016, NCC, SBC, UAE FLS, ABNT NBR, etc.)
+- If detected --> **load `geographic-foundations` first**, which then loads the relevant `country-<x>` dossier (India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, Australia, Brazil)
 - The country dossier filters every downstream topical answer through that jurisdiction's clause-level requirements
 - If no geographic signal detected, proceed to topical routing below using IBC + Eurocodes + ASHRAE + ISO defaults
 

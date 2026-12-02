@@ -558,3 +558,4 @@ This document becomes the baseline against which all design proposals are measur
 - BOMA International (2017). *Office Buildings: Standard Methods of Measurement*. ANSI/BOMA Z65.1.
 - Sport England (2012). *Design Guidance Notes*. Sport England.
 - AUDE (2016). *Guide to Post-Occupancy Evaluation*. Association of University Directors of Estates.
+- Brazil: municipal Codigo de Obras (minimum room areas and dimensions); ABNT NBR 15575-1 (housing performance, furniture-fit and functionality); ANVISA RDC 50/2002 (healthcare programme and minimum areas); FNDE school standards for public schools; NBR 12721 (area definitions for developments). See `country-brazil`.

@@ -577,3 +577,30 @@ The BMS integrates all building services into a single monitoring and control pl
 | Plant room (% GFA) | 2-4 | 5-8 | 8-12 | 3-5 | 5-7 |
 | Ceiling void (mm) | 200-400 | 500-800 | 800-1200 | 400-600 | 350-500 |
 | Riser area (% floor area) | 1.0-1.5 | 1.5-2.5 | 2.5-4.0 | 1.0-2.0 | 1.5-2.5 |
+
+---
+
+## Appendix: Brazilian MEP Standards and Regulations
+
+| System | Standard / regulation | Notes |
+|---|---|---|
+| Low-voltage electrical | ABNT NBR 5410:2004 | Revision in progress (publication expected by end of 2026) |
+| Medium voltage | ABNT NBR 14039 | Substations, transformers |
+| Lightning protection (SPDA) | ABNT NBR 5419 (2026 edition, published Mar 2026) | Replaces 2015 edition; risk analysis drives requirement (equivalent of BS EN 62305) |
+| Places of public assembly | ABNT NBR 13570 | Additional electrical requirements |
+| Photovoltaics | ABNT NBR 16690; fire safety NBR 17193:2025 | Lei 14.300/2022 net-metering framework |
+| Structured cabling | ABNT NBR 14565:2025 | |
+| Cold and hot water | ABNT NBR 5626:2020 | Design, execution, operation, maintenance |
+| Sanitary drainage | ABNT NBR 8160 | |
+| Rainwater drainage | ABNT NBR 10844 | Rainwater harvesting: NBR 15527:2019; non-potable sources: NBR 16783:2019 |
+| Gas | ABNT NBR 15526 (networks) + NBR 13103 (rooms with gas appliances) | Ventilation openings for appliance rooms |
+| Air conditioning | ABNT NBR 16401-1/-2/-3 | Design, thermal comfort, indoor air quality (outdoor-air rates) |
+| HVAC maintenance | Lei 13.589/2018 -- PMOC | Mandatory maintenance plan for climatised public/collective buildings |
+| Indoor air quality | ANVISA RE 9/2003 | Reference values for climatised spaces |
+| Healthcare buildings | ANVISA RDC 50/2002 + ABNT NBR 7256 | Space programme, ventilation/pressure regimes |
+| Sprinklers / hydrants | ABNT NBR 10897 / NBR 13714 + state fire IT; maintenance NBR 17262:2026 | Equivalent role to NFPA 13/14 |
+| Fire detection | ABNT NBR 17240 + NBR ISO 7240 series | |
+| Emergency lighting | ABNT NBR 10898 | |
+| Lifts | ABNT NBR 16858 series (firefighter lift: Part 6) | Accessibility: NBR 9050 + NBR ISO 9386-1 for platforms |
+
+See `country-brazil` Section 10.

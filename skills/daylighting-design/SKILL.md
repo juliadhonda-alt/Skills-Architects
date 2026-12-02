@@ -661,3 +661,20 @@ Iterative refinement:
 13. Clerestory light throw = 1.5-2.5 × clerestory head height above work plane
 14. Circadian stimulus requires ≥ 250 melanopic EDI at eye level for ≥ 4 hours/day
 15. Light pipe loses ~10% flux per 30° bend
+
+---
+
+## Appendix: Brazilian Daylighting and Lighting References
+
+| Reference | Scope |
+|---|---|
+| ABNT NBR 15215 (Parts 1-4) | Daylighting: concepts, calculation, assessment and measurement procedures; Part 3 (2024) adds sunlight exposure assessment |
+| ABNT NBR ISO/CIE 8995-1 | Interior workplace lighting (maintained illuminance, UGR, Ra): offices 500 lux, classrooms 300 lux, corridors 100 lux |
+| ABNT NBR 15575-1 | Residential performance includes minimum daylight and artificial lighting levels per room |
+| Municipal Codigo de Obras | Minimum window area as a fraction of floor area per room (commonly 1/6 to 1/8 for habitable rooms) |
+| PBE Edifica INI-C | Energy-label credit for daylight use in commercial/public buildings |
+| NR-17 | Workplace ergonomics; refers to NBR ISO/CIE 8995-1 |
+
+Brazil spans latitudes from about 5 N to 34 S: solar geometry and shading
+(Section 3) must use the site latitude; much of the country needs year-round
+solar control on north and west facades. See `country-brazil` Section 9.

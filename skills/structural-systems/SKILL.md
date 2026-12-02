@@ -555,3 +555,29 @@ Buildings expand and contract with temperature changes. Concrete shrinks as it c
 - [ ] Construction programme implications of structural choice understood
 - [ ] Fire strategy aligned with structural system
 - [ ] Embodied carbon budget established and structural system selected accordingly
+
+---
+
+## Appendix: Brazilian Structural Standards (ABNT NBR)
+
+For projects in Brazil, the structural engineer designs to ABNT NBRs (limit-state
+philosophy, comparable to Eurocodes/ACI). Architect-relevant references:
+
+| Topic | Standard (current edition) | Architect relevance |
+|---|---|---|
+| Actions and safety | ABNT NBR 8681 | Load combinations, partial factors |
+| Gravity loads | ABNT NBR 6120:2019 | e.g. residential rooms 1.5 kN/m2, offices 2.5 kN/m2 |
+| Wind | ABNT NBR 6123:2023 | New basic wind speed (V0) isopleth map; facade and tall-building design |
+| Seismic | ABNT NBR 15421:2023 | Most of Brazil is low-seismicity; simplified checks in low zones |
+| Reinforced/prestressed concrete | ABNT NBR 6118:2023 + Emenda 1:2026 | Cover by environmental aggressiveness class CAA I-IV (slab 20-45 mm, beam/column 25-50 mm); minimum C20-C40 |
+| Concrete in fire | ABNT NBR 15200:2024 | Minimum dimensions/cover for TRRF |
+| Precast concrete | ABNT NBR 9062 | Connections, tolerances |
+| Cast-in-place concrete walls | ABNT NBR 16055:2022 + Emenda 1:2026 | Common system for social housing |
+| Steel and composite | ABNT NBR 8800:2024 | Steel frames, composite slabs (deck: NBR 16421:2023) |
+| Cold-formed steel | ABNT NBR 14762 | Light steel framing |
+| Timber | ABNT NBR 7190-1 to -7:2022 | Includes engineered timber (glulam, CLT) |
+| Structural masonry | ABNT NBR 16868-1/-2/-3; thin polymer joint NBR 17266-1/-2:2026 | Block units: NBR 6136-1:2026 (concrete), NBR 15270-1:2023 (ceramic) |
+| Foundations | ABNT NBR 6122:2022 | SPT boreholes per NBR 6484 |
+| Housing performance | ABNT NBR 15575-2 | Structural performance and 50-year minimum design life (VUP) |
+
+See `country-brazil` Section 7.

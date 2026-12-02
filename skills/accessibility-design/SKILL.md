@@ -7,7 +7,7 @@ description: >
   for wheelchair access, ramps, stairs, elevators, sanitary facilities, sensory
   accessibility (visual and hearing impairment), neurodiversity-informed design,
   aging in place, and international code comparison across ADA (US), Equality Act/BS 8300
-  (UK), DIN 18040 (Germany), AS 1428 (Australia), and NBC (India).
+  (UK), DIN 18040 (Germany), AS 1428 (Australia), NBC (India), and NBR 9050 (Brazil).
 ---
 
 # Accessibility Design
@@ -635,16 +635,35 @@ Design for temporary impairment:
 - **Key limitation:** Enforcement gap; many existing buildings non-compliant;
   limited provisions for sensory and cognitive accessibility
 
+### NBR 9050 (Brazil)
+
+- **Scope:** ABNT NBR 9050:2020 (2015 edition consolidated with Emenda 1:2020)
+  covers buildings, furniture, urban spaces and equipment; NBR 16537 (tactile
+  floor indicators); NBR ISO 9386-1 (platform lifts)
+- **Key dimensions:** Reference module 0.80 x 1.20 m; 360-degree turning circle
+  1.50 m; door clear width 0.80 m; ramp max 8.33% (1:12) for rises up to
+  0.80 m per flight, 6.25% up to 1.00 m, 5% up to 1.50 m; ramp width min 1.20 m
+  (1.50 m recommended); handrails at 0.92 m and 0.70 m; sidewalk clear path
+  min 1.20 m; WC pan 0.43-0.45 m (max 0.46 m with seat)
+- **Enforcement:** Lei 10.098/2000 + Decreto 5.296/2004 (NBR 9050 mandatory for
+  public and collective-use buildings; habite-se conditioned on compliance);
+  Lei 13.146/2015 (LBI) -- 2% accessible parking (art. 47), 3% accessible units
+  in public housing programmes (art. 32); Estatuto da Pessoa Idosa art. 41 -- 5%
+  senior parking; Decreto 9.451/2018 -- adaptable units in multifamily housing
+- **Key strength:** Single national standard referenced by federal law; strong
+  urban-space coverage (sidewalks, kerb ramps, street furniture)
+- **Key limitation:** Municipal enforcement varies; see `country-brazil` Section 5
+
 ### Comparative Summary
 
-| Requirement | ADA (US) | BS 8300 (UK) | DIN 18040 (DE) | AS 1428 (AU) |
-|---------------------|----------|-------------|----------------|-------------|
-| Route width | 915 mm | 1000-1200 mm| 1200 mm | 1000-1200 mm|
-| Turning space | 1525 mm | 1500 mm | 1500 mm | 1540 mm |
-| Ramp max slope | 1:12 | 1:12-1:15 | 1:12-1:16 | 1:8-1:14 |
-| Door clear width | 815 mm | 800-850 mm | 900 mm | 850 mm |
-| WC grab bar height | 840-915 mm| 680-700 mm* | 850 mm | 810-830 mm |
-| Parking space width | 2440 mm | 2400 mm+ | 3500 mm | 2400 mm |
+| Requirement | ADA (US) | BS 8300 (UK) | DIN 18040 (DE) | AS 1428 (AU) | NBR 9050 (BR) |
+|---------------------|----------|-------------|----------------|-------------|---------------|
+| Route width | 915 mm | 1000-1200 mm| 1200 mm | 1000-1200 mm| 1200 mm |
+| Turning space | 1525 mm | 1500 mm | 1500 mm | 1540 mm | 1500 mm |
+| Ramp max slope | 1:12 | 1:12-1:15 | 1:12-1:16 | 1:8-1:14 | 1:12 (8.33%) |
+| Door clear width | 815 mm | 800-850 mm | 900 mm | 850 mm | 800 mm |
+| WC grab bar height | 840-915 mm| 680-700 mm* | 850 mm | 810-830 mm | see NBR 9050 |
+| Parking space width | 2440 mm | 2400 mm+ | 3500 mm | 2400 mm | stall + 1200 mm aisle |
 
 (*UK grab bars are often lower due to different measurement reference point
 and user research.)

@@ -646,3 +646,31 @@ As buildings become more energy-efficient, embodied carbon becomes the dominant 
 **Exemplars of Circular Design:**
 - **Triodos Bank HQ** (RAU Architects, 2019, Driebergen) — timber structure fully demountable; bolted steel connections; every element logged in material passport (Madaster platform)
 - **Park 20|20** (William McDonough, Amsterdam) — cradle-to-cradle certified; demountable facades; material passports for all buildings
+
+---
+
+## Appendix: Brazilian Material Standards (ABNT NBR)
+
+| Material | Key standards |
+|---|---|
+| Concrete | NBR 6118:2023 (design), NBR 12655 (preparation and control), NBR 7212 (ready-mix), NBR 14931 (execution), NBR 17246:2025 (UHPC) |
+| Reinforcement | NBR 7480 (rebar), NBR 17201:2025 (FRP bars), NBR 17214:2026 (welded mesh for columns) |
+| Steel | NBR 8800:2024, NBR 14762 (cold-formed), NBR 7007 (structural sections) |
+| Timber | NBR 7190-1 to -7:2022 |
+| Aluminium | NBR 15329:2025 (structural products), NBR 14125:2025 (architectural organic coatings) |
+| Concrete blocks | NBR 6136-1/-2:2026 |
+| Ceramic blocks/bricks | NBR 15270-1:2023 |
+| Gypsum blocks / drywall | NBR 16494-1/-2:2025; NBR 15758:2025 (drywall systems) |
+| Glass | NBR 7199 (Emenda 2025); NBR 16835:2025 (tempered-glass hardware) |
+| Windows | NBR 10821 (Parts 1-5) |
+| Ceramic tiles | NBR 13753 / 13754 / 13755; NBR ISO 10545 test series |
+| Render / mortar | NBR 13749, NBR 7200 |
+| Roofing | NBR 15310-1/-2:2025 (ceramic tiles), NBR 15210:2025 + NBR 7196:2026 (fibre-cement) |
+| Paints | NBR 11702:2026 |
+| Waterproofing | NBR 9575 (design), NBR 9574 (execution) |
+| Paving | NBR 9781-1/-2:2026 (interlocking), NBR 16416-1/-2:2026 (permeable) |
+| Fire reaction | NBR 16626:2025 |
+| Recycled aggregates | NBR 15116; site waste per CONAMA 307/2002 |
+| Earth construction | NBR 17249:2025 (framed walls with earth infill) |
+
+Fitness for purpose in housing is judged against ABNT NBR 15575 (durability, VUP).

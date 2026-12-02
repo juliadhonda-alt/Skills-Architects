@@ -512,6 +512,40 @@ Published by the Bureau of Indian Standards (BIS) as SP 7:2016. Advisory in natu
 
 ---
 
+## 12A. BRAZIL -- ABNT NBR SYSTEM + MUNICIPAL AND STATE REGULATION
+
+### 12A.1 Structure
+
+Brazil has no single national building code. Regulation is layered:
+
+| Layer | Instrument | Content |
+|-------|-----------|---------|
+| Federal | Estatuto da Cidade (Lei 10.257/2001), Lei 6.766/1979, Codigo Florestal (Lei 12.651/2012) | Urban policy, subdivision, environmental setbacks (APP) |
+| Federal | Lei 13.146/2015 (LBI), Decreto 5.296/2004, Decreto 9.451/2018 | Accessibility (references ABNT NBR 9050) |
+| Federal | Lei 13.425/2017 (Lei Kiss), NRs (labour ministry) | Fire-safety framework, worker safety (NR-18 construction) |
+| Federal | Lei 8.078/1990 (CDC) art. 39 VIII | Makes ABNT NBRs enforceable in consumer relations |
+| State | Corpo de Bombeiros regulation + ITs (e.g. Sao Paulo Decreto 69.118/2024) | Fire classification, egress, TRRF, systems, AVCB |
+| Municipal | Plano Diretor, LUOS (zoning), Codigo de Obras | CA/TO/TP, setbacks, height, room sizes, permits, habite-se |
+| Technical | ABNT NBRs | NBR 15575 (housing performance), 9050, 9077, 6118, 8800, 6120, 6123, 15220, 5410 ... |
+
+### 12A.2 Key Provisions
+
+**Occupancy classification (fire, Sao Paulo model):** A residential; B lodging; C commercial; D professional services; E education; F public assembly; G automotive; H health/institutional; I industrial; J storage; K energy; L explosives; M special.
+
+**Development control:** Coeficiente de aproveitamento (FAR, basic and maximum with onerous grant OODC), taxa de ocupacao (coverage), taxa de permeabilidade, setbacks, gabarito -- all municipal.
+
+**Fire safety:** Height bands 6 / 12 / 23 / 30 m (Sao Paulo); egress by unidade de passagem 0.55 m (ABNT NBR 9077:2025 + IT-11); TRRF per NBR 14432.
+
+**Structural:** NBR 6118:2023 (concrete), NBR 8800:2024 (steel), NBR 7190:2022 (timber), NBR 6120:2019 (loads), NBR 6123:2023 (wind), NBR 15421:2023 (seismic, mostly low).
+
+**Energy and sustainability:** PBE Edifica INI-C/INI-R (ENCE A-E); NBR 15575 thermal performance; NBR 15220-3:2024 bioclimatic zoning (zones 1-6).
+
+**Accessibility:** NBR 9050:2020 -- ramps 8.33% max, doors 0.80 m, turning circle 1.50 m; 2% accessible parking, 5% senior parking; 3% accessible units in public housing.
+
+See the `country-brazil` skill for the full dossier.
+
+---
+
 ## 13. CROSS-CODE COMPARISON: KEY PARAMETERS
 
 ### 13.1 Maximum Building Height Triggers
@@ -560,6 +594,8 @@ Published by the Bureau of Indian Standards (BIS) as SP 7:2016. Advisory in natu
 | DGNB          | Germany | Buildings, districts            | Bronze/Silver/Gold/Platinum     |
 | CASBEE        | Japan   | New, existing, renovation       | C/B-/B+/A/S                    |
 | GRIHA         | India   | New buildings                   | 1-5 Stars                      |
+| AQUA-HQE      | Brazil  | Buildings, neighbourhoods       | Levels set by Fundacao Vanzolini |
+| PBE Edifica   | Brazil  | Energy label (INI-C / INI-R)    | ENCE A-E                       |
 | WELL v2       | Global  | Health and wellbeing focus      | Silver/Gold/Platinum            |
 | Living Building Challenge | Global | Regenerative design     | Petal certification / Full LBC  |
 | Passive House | Germany | Ultra-low energy                | Classic/Plus/Premium            |

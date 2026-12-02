@@ -2,9 +2,14 @@
 
 ### A Claude Code Skills Plugin by Abhinav Bhardwaj
 
-29 interconnected skills covering building architecture from design theory through construction documentation, **plus 10 country-specific regulatory dossiers** providing clause-level precision for India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, and Australia (v1.1.0). Draws from 50+ architects and theorists, 20+ architectural movements, **10+ country code systems with state/emirate/Land/prefecture-level granularity**, 8+ sustainability certifications, and hundreds of numeric benchmarks across structural, environmental, acoustic, fire, accessibility, and jurisdictional-regulatory domains. Includes 7 Python calculators for area scheduling, U-value computation, daylight estimation, egress compliance, structural loading, energy demand, and cost estimation.
+30 interconnected skills covering building architecture from design theory through construction documentation, **plus 11 country-specific regulatory dossiers** providing clause-level precision for India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, Australia (v1.1.0) and Brazil (v1.2.0). Draws from 50+ architects and theorists, 20+ architectural movements, **10+ country code systems with state/emirate/Land/prefecture-level granularity**, 8+ sustainability certifications, and hundreds of numeric benchmarks across structural, environmental, acoustic, fire, accessibility, and jurisdictional-regulatory domains. Includes 7 Python calculators for area scheduling, U-value computation, daylight estimation, egress compliance, structural loading, energy demand, and cost estimation.
 
-**v1.1.0** | **18 core skills + 1 geographic router + 10 country dossiers = 29 skills** | **7 Python calculators**
+**v1.2.0** | **18 core skills + 1 geographic router + 11 country dossiers = 30 skills** | **7 Python calculators**
+
+## What's New in v1.2.0 -- Brazil (ABNT NBR)
+
+- **`country-brazil`** -- ABNT NBR system and why NBRs are binding (CDC art. 39 VIII); Estatuto da Cidade, Plano Diretor, LUOS and Codigo de Obras (Sao Paulo, Rio, BH, DF, Curitiba, Recife); NBR 15575 housing performance; NBR 9050:2020 + LBI Lei 13.146/2015 + Decreto 9.451/2018 accessibility; state fire regulations (Sao Paulo Decreto 69.118/2024 + ITs, RJ COSCIP, MG, RS, SC), Lei Kiss 13.425/2017, NBR 9077:2025 egress, NBR 14432 TRRF; structural NBRs (6118:2023, 6120:2019, 6123:2023, 15421:2023, 8800:2024, 7190:2022, 6122:2022, 16868); NBR 15220-3:2024 bioclimatic zoning; acoustics NBR 10151/10152/15575; daylighting NBR 15215 + NBR ISO/CIE 8995-1; MEP NBR 5410, 5419:2026, 5626:2020, 8160, 10844, 16401 + PMOC Lei 13.589/2018; PBE Edifica INI-C/INI-R, AQUA-HQE, Selo Casa Azul+; NR-18 and other NRs; ANVISA RDC 50; CAU/RRT; BIM (Decreto 10.306/2020, Lei 14.133/2021, NBR ISO 19650); permit flow (alvara, AVCB, habite-se). Includes `references/nbr-index.md`, a topic index of ~150 NBRs and laws, and `references/maringa-pr.md` (Maringa/PR municipal law + Parana fire code CBMPR)
+- Core skills (accessibility, fire, codes, structure, acoustics, daylighting, envelope, services, sustainability, documentation, materials, spatial planning, programming) gained Brazilian equivalents sections
 
 ## What's New in v1.1.0 -- Country-Specific Precision
 
@@ -398,11 +403,11 @@ python energy_calculator.py --floor-area 500 --envelope-area 800 --average-u-val
 
 ### Standards & Codes Referenced
 
-IBC, NFPA 101, ADA/ABA, ASHRAE 90.1, ASHRAE 62.1, ASHRAE 55, IECC, Building Regulations (England & Wales) Approved Documents A-S, Eurocodes EN 1990-1999, NCC (Australia), NBC (Canada), NBC (India), Japanese Building Standards Law
+IBC, NFPA 101, ADA/ABA, ASHRAE 90.1, ASHRAE 62.1, ASHRAE 55, IECC, Building Regulations (England & Wales) Approved Documents A-S, Eurocodes EN 1990-1999, NCC (Australia), NBC (Canada), NBC (India), Japanese Building Standards Law, ABNT NBRs (Brazil: NBR 15575, 9050, 9077, 6118, 8800, 15220, 10151/10152, 5410)
 
 ### Sustainability Frameworks
 
-LEED BD+C v4.1, BREEAM New Construction, Passive House (PHI/PHIUS), WELL Building Standard v2, DGNB, Living Building Challenge 4.0, RIBA 2030 Climate Challenge, LETI, Architecture 2030
+LEED BD+C v4.1, BREEAM New Construction, Passive House (PHI/PHIUS), WELL Building Standard v2, DGNB, Living Building Challenge 4.0, RIBA 2030 Climate Challenge, LETI, Architecture 2030, PBE Edifica, AQUA-HQE, Selo Casa Azul+
 
 ### Measurement Standards
 
@@ -518,7 +523,7 @@ Together, these three plugins encode the full spectrum of AEC design intelligenc
 
 | Metric | Value |
 |---|---|
-| **Total skills** | 18 |
+| **Total skills** | 30 |
 | **Total files** | 80+ |
 | **Total lines** | 35,000+ |
 | **Python calculators** | 7 |

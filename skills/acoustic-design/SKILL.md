@@ -463,3 +463,20 @@ When acoustic problems are identified in existing buildings, remediation options
 **Suspended ceiling addition:** New suspended ceiling below an existing ceiling, on spring hangers with mineral wool in the void. Adds 8–12 dB airborne and 5–10 dB impact. Reduces room height.
 
 **Sealing gaps and flanking paths:** Often the most cost-effective first intervention. Seal around service penetrations, at skirting board junctions, around window frames, and at junctions between elements. Can recover 3–10 dB of performance lost to air leakage and flanking.
+
+---
+
+## Appendix: Brazilian Acoustic Standards (ABNT NBR)
+
+| Standard | Scope | Notes |
+|---|---|---|
+| ABNT NBR 15575-3/-4/-5 | Residential performance: airborne insulation between units (DnT,w), facade (D2m,nT,w), impact on floors (L'nT,w) | Mandatory minimum (M) + intermediate (I) and superior (S) levels. 2013 minimum references: party wall with a bedroom DnT,w >= 45 dB; separating floor DnT,w >= 45 dB, L'nT,w <= 80 dB. Check the current table |
+| ABNT NBR 10152:2017 (Errata 2020) | Indoor sound pressure reference levels by room use (RLAeq, RLNC) | Equivalent role to NC/NR criteria in Section 5.1 |
+| ABNT NBR 10151:2019 (Errata 2020) | Environmental noise measurement and limits by area type | RLAeq day/night: 50/45 strictly residential, hospitals, schools; 55/50 mixed mainly residential; 60/55 mixed commercial; 65/55 mixed recreational; 70/60 industrial |
+| ABNT NBR 12179 | Acoustic treatment of enclosed rooms | Reverberation design |
+| ABNT NBR ISO 12354-2:2025 / -3:2025 | Prediction of building acoustic performance from elements | Same method as EN ISO 12354 |
+| ABNT NBR ISO 16032:2025 | Measurement of building-services equipment noise | |
+| ABNT NBR ISO 10052 | Simplified field measurement of insulation and equipment noise | |
+| NR-15 / NR-17 | Occupational noise / workplace comfort | Labour regulations |
+
+Municipal noise laws (e.g. PSIU in Sao Paulo) may impose stricter limits. See `country-brazil` Section 6.

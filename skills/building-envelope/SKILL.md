@@ -600,6 +600,17 @@ The psi-value (linear thermal transmittance) quantifies the additional heat loss
 | EN 1991-1-4 | Wind actions on structures (wind load for facade design) | Europe |
 | ASTM E283 | Air leakage of curtain walls and windows | USA |
 | ASTM E331 | Water penetration under static pressure | USA |
+| ABNT NBR 15575-4 / -5 | Residential wall and roof performance (thermal, acoustic, durability, watertightness) | Brazil |
+| ABNT NBR 15220-1/-2/-3:2024 | Thermal performance; U, thermal capacity, solar factor; bioclimatic zoning (zones 1-6, municipal) | Brazil |
+| ABNT NBR ISO 12631:2026 | Thermal transmittance of curtain walling | Brazil |
+| ABNT NBR 10821 (Parts 1-5) | Windows for buildings: requirements and tests (wind, water, air) | Brazil |
+| ABNT NBR 7199 (Emenda 2025) | Glazing in buildings: design and installation | Brazil |
+| ABNT NBR 14718 | Guardrails | Brazil |
+| ABNT NBR 9575 / 9574 | Waterproofing design / execution | Brazil |
+| ABNT NBR 13755 | Ceramic tile cladding on facades | Brazil |
+| ABNT NBR 10636-3:2025 | Fire resistance of curtain walls | Brazil |
+| ABNT NBR 6123:2023 | Wind loads for facade design | Brazil |
+| PBE Edifica INI-C / INI-R | Envelope contribution to building energy label | Brazil |
 
 ### Envelope Performance Rules of Thumb
 
