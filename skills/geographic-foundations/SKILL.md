@@ -60,7 +60,7 @@ When a user query includes any of the following signals, route to the named coun
 | City name | "Tokyo", "Osaka", "Yokohama", "Kyoto", "Sapporo", "Fukuoka" | `country-japan` |
 | City name | "Beijing", "Shanghai", "Guangzhou", "Shenzhen", "Chengdu", "Chongqing", "Hong Kong" | `country-china` (HK = SAR but follows BD Hong Kong codes; flag) |
 | City name | "Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Canberra", "Hobart" | `country-australia` |
-| City name | "Sao Paulo", "Rio de Janeiro", "Brasilia", "Belo Horizonte", "Curitiba", "Porto Alegre", "Salvador", "Recife", "Fortaleza", "Manaus" | `country-brazil` |
+| City name | "Sao Paulo", "Rio de Janeiro", "Brasilia", "Belo Horizonte", "Curitiba", "Porto Alegre", "Salvador", "Recife", "Fortaleza", "Manaus", "Maringa", "Londrina" | `country-brazil` (Maringa: `references/maringa-pr.md`) |
 | Currency cue | "USD" (with site/cost) | `country-usa` (probable) |
 | Currency cue | "INR", "Lakh", "Crore" | `country-india` |
 | Currency cue | "AED", "Dirham" | `country-uae` |

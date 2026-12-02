@@ -44,7 +44,7 @@
 | MG | Lei 14.130/2001 + Decreto 47.998/2020 + ITs CBMMG |
 | RS | LC 14.376/2013 + RTs CBMRS |
 | SC | Lei 16.157/2013 + INs CBMSC |
-| PR | CSCIP + NPTs CBMPR |
+| PR | Lei 19.449/2018 (alt. Lei 22.367/2025) + Decreto 11.868/2018 + CSCIP + NPTs/NPAs CBMPR |
 
 ## 3. Desempenho, projeto e documentação
 
