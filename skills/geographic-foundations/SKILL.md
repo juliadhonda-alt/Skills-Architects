@@ -3,14 +3,12 @@ name: geographic-foundations
 description: >
   Auto-activated geographic context router for the Architect Skills plugin. Detects the country
   or jurisdiction of any architectural query and routes to the correct country-specific dossier
-  (India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, Australia). Encodes the
+  (India, UAE, Saudi Arabia, USA, UK, Germany, Singapore, Japan, China, Australia, Brazil). Encodes the
   global regulatory landscape: which authority issues which code, the hierarchy between
   national/state/municipal regulation, code adoption status by version year, the dominant
   energy/seismic/fire/accessibility codes per jurisdiction, and the cross-walk between national
-  codes and the international reference systems (IBC, NFPA, Eurocodes, ISO, ASCE). Maintains a
-  precise inventory of which country uses which Eurocode National Annex, which states/emirates/
-  Lander/prefectures publish their own modifications, and where international standards apply
-  by reference. Triggers country-specific skills when geographic context is detected in user
+  codes and the international reference systems (IBC, NFPA, Eurocodes, ISO, ASCE), including
+  which sub-national bodies publish their own modifications. Triggers country-specific skills when geographic context is detected in user
   query (city name, project location, language cues, code reference) and supplies global
   framework comparisons when no specific jurisdiction is declared.
 user-invocable: false
@@ -40,6 +38,7 @@ When a user query includes any of the following signals, route to the named coun
 | Country name | "Japan", "Nippon", "JP" | `country-japan` |
 | Country name | "China", "PRC", "Zhongguo" | `country-china` |
 | Country name | "Australia", "AU", "Oz" | `country-australia` |
+| Country name | "Brazil", "Brasil", "BR" | `country-brazil` |
 | Code reference | "IBC", "IRC", "IECC", "ASCE 7" | `country-usa` (then `building-codes` for IBC depth) |
 | Code reference | "NBC India", "ECBC", "IS 1893", "IS 875" | `country-india` |
 | Code reference | "NBC 2016" | `country-india` (disambiguate from "NBC Canada") |
@@ -51,6 +50,7 @@ When a user query includes any of the following signals, route to the named coun
 | Code reference | "Building Standards Act", "Kenchiku Kijun Hou" | `country-japan` |
 | Code reference | "GB 50016", "GB 50352", "GB 50011", "JGJ" | `country-china` |
 | Code reference | "BCA Singapore", "URA", "SCDF Fire Code" | `country-singapore` |
+| Code reference | "NBR", "ABNT", "NBR 9050", "NBR 15575", "NBR 6118", "AVCB", "Corpo de Bombeiros IT", "PBE Edifica", "Codigo de Obras" | `country-brazil` |
 | City name | "Mumbai", "Delhi", "Bangalore", "Chennai", "Hyderabad", "Kolkata", "Pune", "Ahmedabad" | `country-india` |
 | City name | "Dubai", "Abu Dhabi", "Sharjah", "Ajman" | `country-uae` |
 | City name | "Riyadh", "Jeddah", "Mecca", "Medina", "Dammam", "NEOM" | `country-saudi-arabia` |
@@ -60,6 +60,7 @@ When a user query includes any of the following signals, route to the named coun
 | City name | "Tokyo", "Osaka", "Yokohama", "Kyoto", "Sapporo", "Fukuoka" | `country-japan` |
 | City name | "Beijing", "Shanghai", "Guangzhou", "Shenzhen", "Chengdu", "Chongqing", "Hong Kong" | `country-china` (HK = SAR but follows BD Hong Kong codes; flag) |
 | City name | "Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Canberra", "Hobart" | `country-australia` |
+| City name | "Sao Paulo", "Rio de Janeiro", "Brasilia", "Belo Horizonte", "Curitiba", "Porto Alegre", "Salvador", "Recife", "Fortaleza", "Manaus" | `country-brazil` |
 | Currency cue | "USD" (with site/cost) | `country-usa` (probable) |
 | Currency cue | "INR", "Lakh", "Crore" | `country-india` |
 | Currency cue | "AED", "Dirham" | `country-uae` |
@@ -70,13 +71,14 @@ When a user query includes any of the following signals, route to the named coun
 | Currency cue | "JPY", "Yen" | `country-japan` |
 | Currency cue | "CNY", "RMB", "Yuan" | `country-china` |
 | Currency cue | "AUD" | `country-australia` |
+| Currency cue | "BRL", "R$", "Real/Reais" | `country-brazil` |
 
 ### 1.2 Indirect/Inferential Triggers
 
 - **Site climate description** ("hot-arid", "tropical monsoon", "Mediterranean", "temperate maritime", "subarctic", "humid subtropical") combined with a city name -> resolve city -> country.
 - **Cultural cue** ("vastu compliance", "qibla orientation", "feng shui", "minka", "haveli", "courtyard house with majlis") -> infer country/region (India, MENA, China/HK, Japan, India respectively).
 - **Standard organisation reference** ("BIS spec", "DIN-tested", "JIS-marked", "GB-stamped", "BSI-certified") -> country.
-- **Regulatory authority name** ("Civil Defence approval", "Trakhees", "Tatweer", "MoHUA", "MLIT", "Bauamt") -> country.
+- **Regulatory authority name** ("Civil Defence approval", "Trakhees", "Tatweer", "MoHUA", "MLIT", "Bauamt", "Prefeitura", "Corpo de Bombeiros", "CAU/RRT") -> country.
 - **Language cue in proper noun** ("brise-soleil"+"ECBC" Indian usage; "rohbau" German; "shikkui" Japanese; "majlis" Arab; "joglo" Indonesian; "shophouse" Singaporean).
 
 ### 1.3 Default Behaviour
@@ -107,6 +109,7 @@ A national model code is issued but each state/province adopts a version (or mod
 - **Australia** (NCC 2022 published by ABCB; each state administers via Building Act, with state-specific variations published as appendices.)
 - **India** (NBC 2016 issued by BIS; states/UTs notify their own Building Bye-Laws and Development Control Regulations -- DCR/DCPR. Code is not legally binding by itself.)
 - **Canada** (NBC of Canada 2020; provinces adopt -- Ontario OBC, BC BCBC, Quebec separate regime. Out of Tier-1.)
+- **Brazil** (no national building code: federal law sets urban-policy, accessibility, consumer and labour rules; ABNT NBRs are the technical layer, binding via CDC art. 39 VIII and by reference; each state Corpo de Bombeiros issues fire regulations + ITs; each municipality issues Plano Diretor, zoning (LUOS) and Codigo de Obras. Hybrid of B and C.)
 
 ### 2.3 Archetype C -- Federal Framework + State/Land Sovereignty
 
@@ -152,6 +155,7 @@ Many Tier-1 countries are *hybrid*: e.g., Japan permits performance verification
 | **Japan** | Building Standards Act 1950 (Kenchiku Kijun Ho) + Cabinet Order + MLIT Notifications | Act on Improvement of Energy Consumption Performance of Buildings 2015 (Kenchikubutsu Sho-Energy Ho) | Fire Service Act + Fire Service Law Enforcement Order | Heart Building Law 2006 (Barrier-Free Law) |
 | **China** | GB 50352-2019 (Civil Buildings Unified Design Standard) + GB 50016-2014 (fire) + 50 other GB codes | GB 55015-2021 (General code building energy) + GB 50189-2015 (public buildings) | GB 50016-2014/2018 (fire), GB 50045-95/2005 (high-rise) | GB 50763-2012 (Accessibility) |
 | **Australia** | NCC 2022 Vol 1 (Class 2-9), Vol 2 (Class 1, 10), Vol 3 (plumbing) | NCC Section J (Vol 1) + NatHERS 7-star (Vol 2 housing) | NCC Section C, D, E + AS 1530, AS 4072 series | NCC Vol 1 Part D3 + AS 1428.1-2021 + Disability (Access to Premises) Standards 2010 |
+| **Brazil** | Municipal Codigo de Obras + LUOS + ABNT NBR 15575 (housing performance) | PBE Edifica INI-C / INI-R (Portaria Inmetro 309/2022); NBR 15575 thermal; NBR 15220-3:2024 zoning | State Corpo de Bombeiros regulation + ITs (SP Decreto 69.118/2024); NBR 9077:2025; NBR 14432; Lei 13.425/2017 | ABNT NBR 9050:2020 + Lei 13.146/2015 (LBI) + Decreto 5.296/2004 + Decreto 9.451/2018 |
 
 ### 3.2 Seismic, Wind, Snow Loading Codes
 
@@ -167,6 +171,7 @@ Many Tier-1 countries are *hybrid*: e.g., Japan permits performance verification
 | **Japan** | Building Standards Act Art. 20 + MLIT 2009 Notification + AIJ standards; Level 1 (475-yr) + Level 2 (2475-yr) design | Building Standards Act + AIJ Recommendations for Loads on Buildings 2015 | AIJ Recommendations -- regional snow load maps by city |
 | **China** | GB 50011-2010 (seismic design of buildings) -- 6 zones (degree 6 to 9) | GB 50009-2012 (load code) -- 4 wind zones | GB 50009-2012 -- snow load maps |
 | **Australia** | AS 1170.4-2007 (low to moderate) | AS/NZS 1170.2:2021 -- regions A, B, C (cyclonic), D (severe cyclonic) | AS/NZS 1170.3:2003 -- snow for alpine regions |
+| **Brazil** | ABNT NBR 15421:2023 (low seismicity over most of territory; zones 0-4) | ABNT NBR 6123:2023 (basic wind speed isopleths V0) | N/A (no snow load code; NBR 6120:2019 for gravity loads) |
 
 ### 3.3 Code Reference Hierarchy When Designing Cross-Border
 
@@ -221,6 +226,7 @@ Every country uses a slightly different climate zone classification. The archite
 | Japan | Sho-Energy Ho + Notification 265 | 8 climate zones (Region 1 Hokkaido -- Region 8 Okinawa) |
 | China | GB 50176-2016 Thermal Design | 5 zones: Severe Cold, Cold, Hot Summer Cold Winter (HSCW), Hot Summer Warm Winter (HSWW), Temperate |
 | Australia | NCC + NatHERS | 8 climate zones (Zone 1 tropical Darwin -- Zone 8 alpine Mt Buller) |
+| Brazil | ABNT NBR 15220-3:2024 (+ TR 15220-3-1 city list) | Municipal-level zoning, zones 1-6: cold zones 1-2 (R rigorous / M moderate winter), hot zones 3-6 (A humid / B dry). Replaces 2005 Z1-Z8 (Curitiba Z1, Sao Paulo Z3, Brasilia Z4, Rio/Salvador/Manaus Z8) |
 
 When a user gives a city, resolve to BOTH the local zone and the ASHRAE zone -- design references in this plugin use both.
 
@@ -250,6 +256,10 @@ When a query references a standard, this table identifies the issuing country an
 | AS 3600-2018 (concrete) | Australia | Adopts ULS; design model close to ACI 318 |
 | AS 4100-2020 (steel) | Australia | Close to AISC; minor partial factor differences |
 | AS 1170 / AS 1170.4 (loads / seismic) | Australia/NZ | AS/NZS standard; distinct from EN 1991 |
+| ABNT NBR 6118:2023 (concrete) | Brazil | Limit-state; CEB-FIP/fib lineage, close to EN 1992 |
+| ABNT NBR 8800:2024 (steel + composite) | Brazil | Limit-state; AISC 360 / EN 1993 influences |
+| ABNT NBR 7190:2022 (timber) | Brazil | Limit-state; 7 parts |
+| ABNT NBR 6120:2019 / 6123:2023 / 15421:2023 | Brazil | Loads / wind / seismic -- equivalent role to ASCE 7 or EN 1991/1998 |
 | JASS / AIJ-RC (concrete) | Japan | Two-level seismic design embedded |
 | AIJ-S (steel) | Japan | Two-level seismic + capacity design |
 | SBC 304 (concrete) | Saudi | IBC/ACI 318 derived |
@@ -269,6 +279,7 @@ When a query references a standard, this table identifies the issuing country an
 | ISO 23932 | Worldwide | Fire safety engineering -- general |
 | GB 50016-2014 (2018 ed.) | China | Code for fire protection design of buildings |
 | Japan Fire Service Act + FSL Enforcement Order | Japan | Distinct two-tier (preventive + structural) |
+| State Corpo de Bombeiros ITs + ABNT NBR 9077:2025 + NBR 14432 | Brazil | Egress (unidade de passagem 0.55 m) + TRRF; IBC Ch. 10 / NFPA 101 analogue |
 
 ### 5.3 Accessibility
 
@@ -286,6 +297,7 @@ When a query references a standard, this table identifies the issuing country an
 | SBC 801 Part 11 | Saudi | ANSI A117.1-derived |
 | Code on Accessibility 2019 (BCA) + Universal Design Index | Singapore | -- |
 | Dubai Universal Design Code 2017 | UAE Dubai | -- |
+| ABNT NBR 9050:2020 + LBI Lei 13.146/2015 | Brazil | Ramp max 8.33%, door 0.80 m clear, 1.50 m turning circle |
 
 ### 5.4 Energy & Sustainability
 
@@ -302,6 +314,7 @@ When a query references a standard, this table identifies the issuing country an
 | ECBC 2017 + ECBC-R 2018 + GRIHA + IGBC | India | -- |
 | Estidama Pearl 2010 + Al Sa'fat 2016 + Mostadamah | UAE | -- |
 | SBC 601-CR + Saudi Mostadamah Building Code | Saudi | -- |
+| PBE Edifica INI-C/INI-R + NBR 15575 + NBR 15220 | Brazil | LEED, AQUA-HQE, Selo Casa Azul+, EDGE, GBC Brasil |
 
 ---
 
@@ -321,6 +334,7 @@ When advising on permit, certification, or approval, route to the named authorit
 | **Japan** | Tokutei Gyousei Cho (Designated Administrative Officer) -- typically prefecture or designated city; Confirmation Inspection Agency (private since 1998) | Same agency + Fire Department review (Shobosho); Article 7 inspection | Energy compliance by Designated Inspector under 2015 Act; CASBEE assessor | Heart Building Law approval by designated agency; specified housing under Choju Juutaku Hyouka |
 | **China** | Local Construction Bureau (Jianshe Ju) + Planning Bureau (Guihua Ju); permit = Jianshe Gongcheng Guihua Xuke Zheng | Same + Public Security Fire Department (Gong'an Xiaofang); since 2019 transferred to Emergency Management Department | MOHURD (national) + provincial Construction Department; Green Building Label issued by CSGBC | Disability Persons' Federation (Canlianhui) + Construction Bureau |
 | **Australia** | State Building Authority (Building Commission VIC, NSW Fair Trading, QBCC QLD); private Building Surveyor for assessment | State Fire & Rescue Service + Australian Building Codes Board for code; performance solutions via Fire Engineer (FPA Australia) | NCC Section J via Building Surveyor; NatHERS by accredited assessor (AAA) | Premises Standards via Building Surveyor; AAAA accredited Access Consultant; Human Rights Commission complaints |
+| **Brazil** | Prefeitura (municipal licensing secretariat): alvara de aprovacao/execucao, habite-se; RRT (CAU) / ART (CREA) for responsible professional | State Corpo de Bombeiros Militar: fire project approval + inspection -> AVCB / CLCB (SP) | Inmetro-accredited inspection body (OIA) issues ENCE (PBE Edifica); Procel seal | Prefeitura at habite-se (Decreto 5.296/2004); Ministerio Publico enforcement |
 
 ---
 
@@ -340,6 +354,8 @@ When detection succeeds, load the relevant country skill *immediately* and then 
 | Project in Tokyo + seismic | `country-japan` | `structural-systems` (filter by Building Standards Act Article 20 + AIJ) |
 | Project in Shanghai + fire | `country-china` | `fire-life-safety` (filter by GB 50016-2014) |
 | Project in Sydney + NCC | `country-australia` | `building-codes` + relevant NCC section |
+| Project in Sao Paulo + fire/egress | `country-brazil` | `fire-life-safety` (filter by Decreto SP 69.118/2024 + IT-11 + NBR 9077:2025) |
+| Housing in Brazil + performance | `country-brazil` | `building-envelope` + `acoustic-design` (filter by NBR 15575 + NBR 15220-3:2024) |
 
 If the project spans multiple jurisdictions (international firm, master plan with foreign anchor tenant, embassy/diplomatic), apply the **stricter** of the two for each parameter and document the source per item.
 
@@ -371,6 +387,7 @@ COUNTRY SKILL ACTIVE
     |       e.g., "NYC" --> IBC 2024 + NYC BC 2022 amendments
     |       e.g., "Bavaria" --> BayBO + DIN-based Brandschutznachweis
     |       e.g., "California" --> IBC + Title 24 Part 6 (energy) + Part 11 (CalGreen)
+    |       e.g., "Sao Paulo" --> municipal LPUOS + Codigo de Obras + CBPMESP ITs
     |
     +--- Version year of code in force?
     |       Older codes still in force for permits issued before transition.
@@ -409,4 +426,4 @@ In all other cases involving design decisions tied to a real location, this skil
 
 ---
 
-*Sources: ICC (International Code Council) -- IBC/IRC/IECC/IFC 2024 editions; NFPA -- NFPA 101 2024 + NFPA 70 2023; BSI -- Building Regulations 2010 + Approved Documents A-S 2010-2025; DIBt + Lander -- MBO 2002/2019 + 16 Landesbauordnungen current editions; BIS -- NBC 2016 + IS codes current editions; BEE -- ECBC 2017 + ECBC-R 2018; MoHUA India -- Harmonised Guidelines 2021; SBCNC -- Saudi Building Code 2018 9-part series; UAE Civil Defence -- UAE Fire & Life Safety Code 2018; Dubai Municipality -- Dubai Building Code 2021; Department of Municipalities and Transport Abu Dhabi -- ADIBC 2013 + Estidama Pearl Rating; BCA Singapore -- Building Control Act + Building Control Regulations 2003 + 2021 update + SCDF Fire Code 2018; MLIT Japan -- Building Standards Act + Cabinet Order + recent Notifications; MOHURD China -- GB 50352-2019, GB 50016-2014 (2018 ed.), GB 50011-2010, GB 55015-2021; ABCB Australia -- NCC 2022 Volumes 1-3; ISO -- 21542:2021, 23932:2018; CEN -- EN 1990-1999 Eurocode suite current editions with national annexes; ASHRAE -- 90.1-2022, 62.1-2022, 55-2020, 169-2021.*
+*Sources: ICC (International Code Council) -- IBC/IRC/IECC/IFC 2024 editions; NFPA -- NFPA 101 2024 + NFPA 70 2023; BSI -- Building Regulations 2010 + Approved Documents A-S 2010-2025; DIBt + Lander -- MBO 2002/2019 + 16 Landesbauordnungen current editions; BIS -- NBC 2016 + IS codes current editions; BEE -- ECBC 2017 + ECBC-R 2018; MoHUA India -- Harmonised Guidelines 2021; SBCNC -- Saudi Building Code 2018 9-part series; UAE Civil Defence -- UAE Fire & Life Safety Code 2018; Dubai Municipality -- Dubai Building Code 2021; Department of Municipalities and Transport Abu Dhabi -- ADIBC 2013 + Estidama Pearl Rating; BCA Singapore -- Building Control Act + Building Control Regulations 2003 + 2021 update + SCDF Fire Code 2018; MLIT Japan -- Building Standards Act + Cabinet Order + recent Notifications; MOHURD China -- GB 50352-2019, GB 50016-2014 (2018 ed.), GB 50011-2010, GB 55015-2021; ABCB Australia -- NCC 2022 Volumes 1-3; ISO -- 21542:2021, 23932:2018; CEN -- EN 1990-1999 Eurocode suite current editions with national annexes; ASHRAE -- 90.1-2022, 62.1-2022, 55-2020, 169-2021; ABNT -- NBR catalogue (versions checked Dec 2026 via CBIC technical-standards bulletins); Planalto -- Brazilian federal legislation; CBPMESP -- Decreto SP 69.118/2024 + ITs; Inmetro -- PBE Edifica.*

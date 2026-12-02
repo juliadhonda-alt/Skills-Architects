@@ -5,7 +5,8 @@ description: >
   BREEAM New Construction, Passive House (PHI/PHIUS), WELL Building Standard v2,
   DGNB, Living Building Challenge, Net Zero Carbon strategies, whole-life carbon
   assessment, embodied carbon reduction, operational energy targets, circular
-  economy in architecture, and design for disassembly.
+  economy in architecture, and design for disassembly. Includes Brazilian
+  frameworks (PBE Edifica INI-C/INI-R, AQUA-HQE, Selo Casa Azul+).
 ---
 
 # Building Sustainability
@@ -85,6 +86,17 @@ Selecting the right sustainability framework depends on project geography, clien
 - **Architect's influence:** Almost total. The architect's design decisions — site restoration, water independence, energy generation, material sourcing, biophilic design — determine whether the project can achieve certification.
 
 ---
+
+### 1.8 Brazil -- PBE Edifica, AQUA-HQE, Selo Casa Azul+
+
+**Best for:** Projects in Brazil.
+
+- **PBE Edifica (Inmetro/Procel):** National energy label ENCE A-E for commercial, services and public buildings (INI-C) and residential (INI-R), Portaria Inmetro 309/2022; compares primary energy with a reference building. Class A mandatory for new/retrofitted federal public buildings (IN SLTI/MP 2/2014); Selo Procel Edificacoes for class A
+- **AQUA-HQE (Fundacao Vanzolini):** Brazilian adaptation of French HQE
+- **Selo Casa Azul+ CAIXA:** For housing financed by Caixa Economica Federal
+- **LEED / GBC Brasil Casa / Condominio / Zero Energy (GBC Brasil)** and **EDGE (IFC)** are widely used
+- **Baseline regulation:** ABNT NBR 15575 thermal performance + NBR 15220-3:2024 bioclimatic zoning (zones 1-6); rainwater NBR 15527:2019; construction waste CONAMA 307/2002
+- See `country-brazil` Section 8
 
 ## Section 2: LEED BD+C v4.1
 

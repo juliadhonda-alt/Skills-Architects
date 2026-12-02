@@ -308,6 +308,18 @@ listed firestop system:
 | Industrial (6) | 25 m | 45 m |
 | Storage (7a) | 25 m | 45 m |
 
+**Brazil (state Corpo de Bombeiros ITs + ABNT NBR 9077:2025):**
+
+Each state fire brigade publishes its own regulation and technical instructions;
+Sao Paulo (Decreto 69.118/2024 + IT-11 Saidas de Emergencia) is the reference
+most other states mirror. Maximum travel distances come from the IT-11 table by
+occupancy group, number of exits (one vs more than one) and presence of
+sprinklers/detection -- check the current state IT rather than a national value.
+Exit width uses the *unidade de passagem* method: N = population / capacity per
+unit, unit = 0.55 m, minimum 2 units (1.10 m). NBR 9077 was revised in 2025
+(Errata 1:2026); state ITs may still cite the 2001 edition until updated. See
+`country-brazil` Section 4.
+
 **Comparison note:** UK travel distances are significantly shorter than IBC
 because the UK does not generally mandate sprinklers in the same way as the
 IBC (sprinkler credit is a specific extension of the base distance, not a
@@ -453,6 +465,13 @@ Areas of temporary safety for persons unable to use stairs:
 | Up to 18 m | 60 min | 60 min |
 | Up to 30 m | 90 min | 90 min |
 | Over 30 m | 120 min | 120 min |
+
+**Brazil:** TRRF (required fire-resistance time) per ABNT NBR 14432 and the
+state IT (IT-08 in Sao Paulo), by occupancy group and height band, typically
+30-120 min. Element design: NBR 15200:2024 (concrete), NBR 14323 (steel and
+composite); fire-reaction classification of linings per NBR 16626:2025 and the
+state CMAR instruction (IT-10 in Sao Paulo). Height bands in Sao Paulo
+(Decreto 69.118/2024, Table 2): up to 6 m, 6-12 m, 12-23 m, 23-30 m, >30 m.
 
 ### Protection Methods
 

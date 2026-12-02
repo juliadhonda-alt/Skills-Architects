@@ -661,3 +661,26 @@ The standards in this document align with:
 - ISO 19650 (BIM Information Management)
 - National CAD Standard (NCS) -- United States
 - BS 1192 / PAS 1192 -- United Kingdom
+
+---
+
+## Appendix: Brazilian Documentation Standards and Practice
+
+| Topic | Reference | Notes |
+|---|---|---|
+| Project stages and deliverables | ABNT NBR 16636-1/-2 (replaced NBR 13531/13532) | Stages: survey (LV), preliminary study (EP), preliminary design (AP), legal/permit design (PL), executive design (PE) |
+| Architectural drawing representation | ABNT NBR 6492 | Symbols, scales, content of plans/sections/elevations |
+| Drawing sheets | ABNT NBR 16752 | Sheet sizes A0-A4, title block |
+| Modular coordination | ABNT NBR 15873 | |
+| Cost and area calculation for developments | ABNT NBR 12721 | Basis of the CUB (unit construction cost index) and incorporacao |
+| Public-works budgeting | SINAPI (Decreto 7.983/2013) | Mandatory reference for federal funds |
+| Specifications | Memorial descritivo + caderno de encargos (no national MasterFormat equivalent); classification NBR 15965 | |
+| BIM | ABNT NBR ISO 19650-1 to -5 (2025), -6 (2026); IFC NBR ISO 16739-1:2026; NBR ISO 12006-2/-3 | Lei 14.133/2021 art. 19 par. 3 (BIM preferred in public works); Decreto 10.306/2020; Decreto 11.888/2024 |
+| Professional responsibility | RRT (CAU, Lei 12.378/2010) / ART (CREA, Lei 5.194/1966) | Required for every design and construction service |
+| Owner's manual and maintenance | ABNT NBR 14037, NBR 5674 | Delivered at handover |
+| Warranty periods | ABNT NBR 17170:2022; Codigo Civil art. 618 (5 years, structural safety) | |
+| Renovations | ABNT NBR 16280 | Renovation plan approved by condominium |
+| Building inspection / forensic | ABNT NBR 16747; NBR 13752:2024 | |
+| Housing performance evidence | ABNT NBR 15575 | Designers must declare VUP and performance level |
+
+See `country-brazil` Sections 12-13.

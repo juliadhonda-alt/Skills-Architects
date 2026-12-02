@@ -533,6 +533,10 @@ Wayfinding effectiveness can be measured through:
 | Approved Document M | Access to and use of buildings (accessibility) | England & Wales |
 | DIN 18065 | Stairs in buildings — terminology, dimensions | Germany |
 | DIN 18040-1/2 | Accessible design (public / residential) | Germany |
+| ABNT NBR 9077:2025 + state fire ITs (Sao Paulo IT-11) | Egress design, unidade de passagem (0.55 m), stair types NE/EP/PF/AE | Brazil |
+| ABNT NBR 9050:2020 | Accessibility (routes, ramps, lifts, WCs) | Brazil |
+| Municipal Codigo de Obras | Minimum room sizes, ceiling heights, openings | Brazil |
+| ANVISA RDC 50/2002 | Healthcare space planning | Brazil |
 | BS 8300 | Design of accessible and inclusive built environment | UK |
 | ADA Standards | Accessibility in public accommodations | USA |
 | CIBSE Guide D | Vertical transportation (elevator design) | UK / international |

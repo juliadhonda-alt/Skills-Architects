@@ -782,6 +782,27 @@ Current code trends (2021 IBC and later amendments):
 - **Energy:** NECB (National Energy Code for Buildings) 2020; tiered energy
   performance targets
 
+### Brazil (no national building code)
+
+- **Scope:** No IBC-type model code. Municipalities issue Plano Diretor, zoning
+  (LUOS) and Codigo de Obras (room sizes, ceiling heights, openings); states
+  issue fire regulations through the Corpo de Bombeiros (ITs/NTs); federal law
+  covers accessibility, urban policy and labour safety. ABNT NBRs form the
+  technical layer and are binding via consumer law (Lei 8.078/1990, art. 39 VIII)
+  and by reference
+- **Height limits:** Set by municipal zoning (gabarito, CA/TO) and DECEA airport
+  surfaces; fire requirements scale with height bands (Sao Paulo Decreto
+  69.118/2024: 6 / 12 / 23 / 30 m)
+- **Fire resistance:** TRRF per ABNT NBR 14432 + state IT; egress per ABNT NBR
+  9077:2025 + state IT (Sao Paulo IT-11)
+- **Accessibility:** ABNT NBR 9050:2020 + Lei 13.146/2015 (LBI) + Decreto
+  5.296/2004 + Decreto 9.451/2018
+- **Performance:** ABNT NBR 15575 (residential buildings, all systems: structure,
+  floors, walls, roofs, plumbing; thermal, acoustic, durability/VUP)
+- **Energy:** PBE Edifica (INI-C / INI-R, Portaria Inmetro 309/2022), mandatory
+  ENCE class A for new federal public buildings; voluntary elsewhere
+- See `country-brazil` for full detail
+
 ### Key Comparative Observations
 
 1. **Prescriptive vs performance:** IBC and NBC use prescriptive tables for
