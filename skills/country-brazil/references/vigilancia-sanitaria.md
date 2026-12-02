@@ -51,11 +51,17 @@ A vigilância sanitária entra no projeto em dois momentos:
 - **Art. 9º: exige PBA aprovado** para as atividades dos Anexos III e IV.
 
 ### 2.3 Aprovação de Projeto Básico de Arquitetura (PBA) -- SESA/DAPES
-- **Resolução SESA nº 1.891/2024:** regulamento técnico de análise e aprovação de PBA. O art. 6º exige aprovação **antes do início** de construção, reforma ou ampliação. (O texto integral está no documentador.pr.gov.br, que não abriu daqui. Os dados vêm da página da SESA.)
-- **Processo:**
-  - Protocolo pelo sistema **APROJES**, com requerimento (Anexo III da Res. 1.891), ART/RRT, relatório técnico e pranchas.
-  - A DAPES atende as 22 Regionais de Saúde e 399 municípios.
-  - A **Deliberação CIB nº 085/2021** divide entre Estado e município a competência de análise conforme o porte do município. Confirme com a 15ª Regional de Saúde (Maringá) quem analisa o seu caso.
+- **Resolução SESA nº 1.891, de 18/12/2024:** aprova o regulamento técnico para aprovação de PBA de estabelecimentos assistenciais de saúde e de interesse à saúde, do projeto arquitetônico e dos projetos de sistemas de tratamento e distribuição de água para hemodiálise, e a compatibilização do projeto de proteção radiológica com o PBA. O texto integral está no documentador.pr.gov.br (o link baixa o PDF; não foi transcrito aqui). Os dados abaixo vêm da página oficial da DAPES/SESA, lida em 02/12/2026.
+- **Quem precisa:** todo estabelecimento de saúde sujeito à vigilância sanitária. As atividades que exigem PBA aprovado previamente são as dos **Anexos III e IV da Res. SESA 1.034/2020**. A dispensa de aprovação prévia não dispensa a estrutura física exigida: na inspeção, a autoridade pode pedir o PBA.
+- **Quando:** antes do início da construção, reforma ou ampliação (art. 6º da Res. 1.891/2024). Começar a obra antes é infração sanitária. A aprovação da VISA **não substitui** a aprovação pelos demais órgãos (prefeitura, bombeiros etc.).
+- **Quem elabora e analisa:** profissional habilitado pelo CAU ou pelo CREA/Confea com atribuição compatível.
+- **Documentação mínima:** requerimento e declarações (Anexo III da Res. 1.891/2024); ART ou RRT do projeto arquitetônico; relatório técnico; pranchas. Podem ser exigidos documentos complementares conforme a complexidade.
+- **Prazo:** manifestação em até **90 dias** por análise; havendo exigências, o requerente tem igual prazo para reapresentar; até **3 retornos**.
+- **Processo:** pelo sistema **APROJES** (é preciso ter usuário). A Regional de Saúde confere os documentos e comunica pendências pelo protocolo; o requerente acompanha pela consulta de Processo Digital no Autoatendimento.
+- **Competência:** a VISA no Paraná é descentralizada. A **Deliberação CIB nº 085/2021** (Anexo I) divide as ações entre Estado e municípios conforme o porte de pactuação (I, II ou III). A DAPES atende as 22 Regionais de Saúde (399 municípios). Confirme com a 15ª Regional de Saúde (Maringá) ou com a VISA municipal quem analisa o seu caso.
+- **Normas de infraestrutura que a DAPES lista para o PBA:** RDC 50/2002 e RDC 51/2011 (projetos de EAS); série SOMASUS; RDC 222/2018 e Res. Conjunta SEMA/SESA 002/2005 (resíduos; PGRSS para geradores acima de 30 L/semana); NBR 7256:2022, NBR 16401, NBR 17069-1:2023, Portaria MS 3.523/1998 e Lei 13.589/2018 (climatização); RDC 11/2014 e RDC 919/2024 (água para hemodiálise); RDC 611/2022 e IN 96/2021 (radiodiagnóstico e ultrassom).
+- **Contato:** dapes@sesa.pr.gov.br. A página lista analistas da Macrorregião Noroeste, que inclui Maringá.
+- **Em Maringá:** o relatório "Uso do Solo por CNAE" do SIGMARINGA inclui perguntas da Vigilância Sanitária por CNAE (ver `maringa-pr.md`, Seção 3.6).
 - **Normas de uso específico citadas pela SESA** (confirmar se ainda vigentes):
   - Res. SESA 389/2006: norma operacional anterior de aprovação de projetos de EAS, provavelmente substituída pela 1.891/2024.
   - Res. SESA 107/2018: instituições de ensino.
@@ -105,5 +111,7 @@ A vigilância sanitária entra no projeto em dois momentos:
 - Código de Saúde do PR (Lei 13.331/2001 + Decreto 5.711/2002): https://www.saude.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-04/codigo_saude.pdf
 - Resolução SESA 1.034/2020: https://www.saude.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-08/1034_20.pdf
 - SESA, Análise de Projeto Básico de Arquitetura (Res. 1.891/2024, APROJES): https://www.saude.pr.gov.br/Pagina/Analise-de-Projeto-Basico-de-Arquitetura
+- SESA, DAPES (legislação, FAQ, prazos e contato; lida em 02/12/2026): https://www.saude.pr.gov.br/Pagina/Divisao-de-Analise-de-Projetos-de-Estabelecimentos-de-Saude-DAPES
+- Resolução SESA 1.891/2024 (PDF, documentador): https://www.documentador.pr.gov.br/documentador/pub.do?action=d&uuid=@gtf-escriba-sesa@971379a5-6f96-4769-a4bc-a4105dbf8043
 - Maringá, LC 1.205/2019 (SIM/POA): https://sapl.cmm.pr.gov.br/ta/219/text
 - Maringá, SAPL (para conferir o Código Sanitário): https://sapl.cmm.pr.gov.br
