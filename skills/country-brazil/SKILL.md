@@ -170,7 +170,7 @@ Complementares obrigatórias na entrega: **NBR 14037** (manual de uso, operaçã
 | São Paulo | **Decreto 69.118/2024** (revogou o Decreto 63.911/2018), sob LC 1.257/2015 | ITs do CBPMESP (ex.: IT-01 procedimentos, IT-11 saídas de emergência, IT-15 controle de fumaça, IT-43 edificações existentes) -> AVCB ou CLCB |
 | Rio de Janeiro | COSCIP -- Decreto 42/2018 | Notas Técnicas CBMERJ |
 | Minas Gerais | Lei 14.130/2001 + Decreto 47.998/2020 | ITs CBMMG |
-| Paraná | Lei 19.449/2018 (alt. Lei 22.367/2025) + Decreto 11.868/2018 + CSCIP | NPTs e NPAs CBMPR -> CLCB/CVCB (ver `references/maringa-pr.md`) |
+| Paraná | Lei 19.449/2018 (alt. Lei 22.367/2025) + Decreto 11.868/2018 + CSCIP 2026 (Portaria CBMPR 345/2026) | NPTs e NPAs CBMPR -> CLECB/CVCB/CLCB (ver `references/maringa-pr.md`) |
 | Rio Grande do Sul | LC 14.376/2013 (e alterações) | RTs CBMRS |
 | Santa Catarina | Lei 16.157/2013 | INs CBMSC |
 | Distrito Federal | Regulamento CBMDF | NTs CBMDF |
