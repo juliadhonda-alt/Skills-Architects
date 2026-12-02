@@ -50,20 +50,40 @@ A vigilância sanitária entra no projeto em dois momentos:
 - Vale o CNAE de maior risco do estabelecimento (arts. 4º e 8º). Atividade nova sem classificação é tratada como alto risco (art. 18).
 - **Art. 9º: exige PBA aprovado** para as atividades dos Anexos III e IV.
 
-### 2.3 Aprovação de Projeto Básico de Arquitetura (PBA) -- SESA/DAPES
-- **Resolução SESA nº 1.891, de 18/12/2024:** aprova o regulamento técnico para aprovação de PBA de estabelecimentos assistenciais de saúde e de interesse à saúde, do projeto arquitetônico e dos projetos de sistemas de tratamento e distribuição de água para hemodiálise, e a compatibilização do projeto de proteção radiológica com o PBA. O texto integral está no documentador.pr.gov.br (o link baixa o PDF; não foi transcrito aqui). Os dados abaixo vêm da página oficial da DAPES/SESA, lida em 02/12/2026.
-- **Quem precisa:** todo estabelecimento de saúde sujeito à vigilância sanitária. As atividades que exigem PBA aprovado previamente são as dos **Anexos III e IV da Res. SESA 1.034/2020**. A dispensa de aprovação prévia não dispensa a estrutura física exigida: na inspeção, a autoridade pode pedir o PBA.
-- **Quando:** antes do início da construção, reforma ou ampliação (art. 6º da Res. 1.891/2024). Começar a obra antes é infração sanitária. A aprovação da VISA **não substitui** a aprovação pelos demais órgãos (prefeitura, bombeiros etc.).
-- **Quem elabora e analisa:** profissional habilitado pelo CAU ou pelo CREA/Confea com atribuição compatível.
-- **Documentação mínima:** requerimento e declarações (Anexo III da Res. 1.891/2024); ART ou RRT do projeto arquitetônico; relatório técnico; pranchas. Podem ser exigidos documentos complementares conforme a complexidade.
-- **Prazo:** manifestação em até **90 dias** por análise; havendo exigências, o requerente tem igual prazo para reapresentar; até **3 retornos**.
-- **Processo:** pelo sistema **APROJES** (é preciso ter usuário). A Regional de Saúde confere os documentos e comunica pendências pelo protocolo; o requerente acompanha pela consulta de Processo Digital no Autoatendimento.
-- **Competência:** a VISA no Paraná é descentralizada. A **Deliberação CIB nº 085/2021** (Anexo I) divide as ações entre Estado e municípios conforme o porte de pactuação (I, II ou III). A DAPES atende as 22 Regionais de Saúde (399 municípios). Confirme com a 15ª Regional de Saúde (Maringá) ou com a VISA municipal quem analisa o seu caso.
-- **Normas de infraestrutura que a DAPES lista para o PBA:** RDC 50/2002 e RDC 51/2011 (projetos de EAS); série SOMASUS; RDC 222/2018 e Res. Conjunta SEMA/SESA 002/2005 (resíduos; PGRSS para geradores acima de 30 L/semana); NBR 7256:2022, NBR 16401, NBR 17069-1:2023, Portaria MS 3.523/1998 e Lei 13.589/2018 (climatização); RDC 11/2014 e RDC 919/2024 (água para hemodiálise); RDC 611/2022 e IN 96/2021 (radiodiagnóstico e ultrassom).
-- **Contato:** dapes@sesa.pr.gov.br. A página lista analistas da Macrorregião Noroeste, que inclui Maringá.
-- **Em Maringá:** o relatório "Uso do Solo por CNAE" do SIGMARINGA inclui perguntas da Vigilância Sanitária por CNAE (ver `maringa-pr.md`, Seção 3.6).
+### 2.3 Aprovação de Projeto Básico de Arquitetura (PBA) -- Resolução SESA nº 1.891, de 18/12/2024
+
+Texto integral lido em 02/12/2026 (PDF assinado, protocolo 22.954.267-2). Vigora 60 dias após a publicação (art. 42) e **revogou a Res. SESA 389/2006** (art. 43). Aprova o regulamento técnico para PBA de EAS (estabelecimento assistencial de saúde) e EIS (estabelecimento de interesse à saúde), para projetos de sistemas de tratamento e distribuição de água para hemodiálise (STDAH) e para a compatibilização do projeto de proteção radiológica com o PBA.
+
+**Quem e quando**
+- Atividades que exigem PBA: as definidas na **Res. SESA 1.034/2020** (Anexos III e IV) ou na norma que a substituir (art. 5º).
+- Obra nova, reforma ou ampliação: o PBA deve ser aprovado **antes do início da obra** (art. 6º). Só é "reforma/ampliação" o estabelecimento com PBA anterior regular; o construído sem PBA é tratado como regularização, nos moldes de obra nova (art. 5º, §§ 2º e 4º). Imóvel que passa a abrigar atividade de saúde segue a resolução (§ 5º). Manutenção, reparo e recuperação sem alterar layout ou fluxos dispensam reaprovação (§ 6º; art. 2º, IX).
+- A licença sanitária de obra nova, ampliação ou reforma depende do cumprimento da resolução (art. 7º).
+- Competência conforme a pactuação vigente (art. 3º, par. único; Deliberação CIB 085/2021). Na SESA, o requerimento é eletrônico pelo **APROJES** (art. 4º); nas VISAs municipais valem os fluxos locais.
+
+**Documentos (art. 8º)**
+1. **Relatório técnico** (art. 9º e Anexo I): identificação e assinaturas do autor e do responsável legal; memorial das soluções de arquitetura, incluindo fluxos internos e externos; resumo das atividades; especificação básica dos equipamentos de infraestrutura; **premissas técnicas** das instalações elétricas e eletrônicas, hidrossanitárias e fluido-mecânicas e de AVAC, com ART/RRT. O Anexo I pede ainda dados cadastrais e operacionais (horários, funcionários por turno, atendimentos/dia, refeições, roupas, leitos, alunos), proposta assistencial (atividades, especialidades, serviços próprios e terceirizados, soluções para alimentação, roupas, esterilização, gases medicinais, ar comprimido e vácuo), tecnologia construtiva e acabamentos, e a descrição dos fluxos de pessoas, veículos, materiais e **resíduos da fonte ao abrigo externo**. Para EIS com processo produtivo: linhas de produção, matérias-primas e análises laboratoriais (art. 30).
+2. **Representação gráfica** (art. 10 e Anexo II): plantas, cortes longitudinal e transversal e fachadas em escala **não menor que 1:100** (implantação, situação e cobertura em escala livre); locação com acessos e níveis; cobertura; situação; planta esquemática de reforma/ampliação com legenda demolir/construir/existente; ampliações e detalhes. AVAC: planta esquemática (≥ 1:100), fluxograma do sistema e ART. Nas plantas (Anexo II): nomes dos ambientes conforme as normas de referência, todas as cotas e áreas, espessuras de parede, níveis, louças, bancadas, equipamentos não portáteis e de infraestrutura, legenda de acabamentos e de esquadrias, sanitários acessíveis com giro de cadeira de rodas, entre outros. Todas as pranchas com identificação, endereço, autor e registro CAU/CREA, escala gráfica, data, numeração sequencial e áreas total e do pavimento (art. 10, § 3º).
+3. **Requerimento e declaração** (Anexo III).
+4. **ART/RRT** do projeto arquitetônico e das premissas de instalações.
+
+**Análise (arts. 11-17)**
+- Parecer técnico conclusivo por profissional CONFEA/CREA/CAU, avaliando: adequação às atividades; funcionalidade e **fluxos**; **dimensionamento** dos ambientes frente às normas (aceita-se variação de até **5%** nas dimensões mínimas para modulação arquitetônica ou estrutural); instalações ordinárias e especiais; e **materiais de acabamento** por ambiente (art. 13).
+- Aprovado, emite-se o **Relatório de Conclusão de Avaliação de Projeto** (art. 14). A aprovação sanitária não dispensa as demais aprovações (urbanismo, bombeiros, meio ambiente etc.) (art. 15).
+- Ao fim da obra: **Termo de Responsabilidade** do executor e do responsável legal declarando que a obra seguiu o PBA (art. 16); a VISA pode vistoriar (art. 17). O Anexo IV traz o modelo de **Declaração de Conclusão de Obras**, assinada pelo responsável técnico da vistoria.
+
+**Projetos especiais**
+- **Hemodiálise (STDAH):** projeto conforme RDC 11/2014 e RDC 33/2008, com representação gráfica, memorial descritivo e memorial de cálculo assinados pelo autor (arts. 18-23).
+- **Radioproteção:** projeto conforme RDC 611/2022 e RDC 50/2002, dimensionado por sala com o equipamento previsto e com a relação de exames (arts. 24-29); requisitos próprios para ressonância magnética (art. 31); medicina nuclear e radioterapia exigem projeto aprovado pela CNEN compatibilizado com o PBA (art. 33).
+
+**Prazos (arts. 34-39)**
+- Contados da entrega completa da documentação, em **dias corridos**: até **90 dias** para cada uma das três análises; havendo exigências, o requerente tem igual prazo para reapresentar. Depois do terceiro retorno não há novas correções: o analista tem **30 dias** para emitir o relatório de conclusão ou arquivar (art. 34). Arquivado ou indeferido, é preciso novo pedido (art. 35). Prorrogação mediante justificativa (art. 36).
+- PBA aprovado antes da resolução e obra não iniciada: até **24 meses** para começar sem adequar à nova norma (art. 39). Processos em trâmite seguem a norma anterior (art. 37).
+- Guardar PBA e Relatório de Conclusão, em papel ou digital, para fiscalização e futuras reformas (art. 40). Penalidades: Lei 13.331/2001 e Decreto 5.711/2002 (art. 41).
+
+**Página da DAPES/SESA** (lida em 02/12/2026): lista as normas de infraestrutura usadas na análise -- RDC 50/2002, RDC 51/2011 e série SOMASUS; RDC 222/2018 e Res. Conjunta SEMA/SESA 002/2005 (PGRSS para geradores acima de 30 L/semana); NBR 7256:2022, NBR 16401, NBR 17069-1:2023, Portaria MS 3.523/1998 e Lei 13.589/2018 (climatização); RDC 11/2014 e RDC 919/2024 (hemodiálise); RDC 611/2022 e IN 96/2021 (radiologia e ultrassom). Contato: dapes@sesa.pr.gov.br; há analistas da Macrorregião Noroeste, que inclui Maringá. Em Maringá, o relatório "Uso do Solo por CNAE" do SIGMARINGA traz perguntas da Vigilância Sanitária por CNAE (ver `maringa-pr.md`, Seção 3.6).
+
 - **Normas de uso específico citadas pela SESA** (confirmar se ainda vigentes):
-  - Res. SESA 389/2006: norma operacional anterior de aprovação de projetos de EAS, provavelmente substituída pela 1.891/2024.
+  - Res. SESA 389/2006: **revogada** pelo art. 43 da Res. SESA 1.891/2024.
   - Res. SESA 107/2018: instituições de ensino.
   - Res. SESA 162/2005: centros de educação infantil.
 
@@ -92,7 +112,7 @@ A vigilância sanitária entra no projeto em dois momentos:
 
 | Tipologia | Normas principais | Pontos que costumam reprovar |
 |---|---|---|
-| Clínica, consultório, hospital, laboratório | RDC 50 + RDC 63 + RDC 222 + NBR 7256 + Res. SESA 1.891/2024 | Programação sem os ambientes de apoio exigidos (DML, expurgo, sala de utilidades), fluxos sujo/limpo cruzados, falta de lavatório, abrigo de resíduos, energia de emergência |
+| Clínica, consultório, hospital, laboratório | RDC 50 + RDC 63 + RDC 222 + NBR 7256 + Res. SESA 1.891/2024 (pranchas ≥ 1:100, premissas de instalações com ART, fluxos de resíduos descritos) | Programação sem os ambientes de apoio exigidos (DML, expurgo, sala de utilidades), fluxos sujo/limpo cruzados, falta de lavatório, abrigo de resíduos, energia de emergência |
 | Restaurante, lanchonete, cozinha | RDC 216 | Sanitário abrindo para a cozinha, caixa de gordura dentro do preparo, falta de lavatório exclusivo, portas sem fechamento automático, aberturas sem tela |
 | Indústria de alimentos | RDC 275 (Anexo II, item 1) + SIM/POA (LC 1.205/2019) para origem animal | Leiaute com cruzamento de fluxo, vestiários, barreira sanitária |
 | Farmácia e drogaria | RDC 44/2009 | Acesso pela residência, sala de serviços sem privacidade ou lavatório, falta de DML |
