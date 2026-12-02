@@ -70,6 +70,18 @@ MUNICIPAL    Plano Diretor LC 1.424/2024
 
 O Setor de Proteção da Atividade Aeroportuária (SPA) se soma às restrições do DECEA para o aeroporto de Maringá.
 
+### 3.3 Consulta do lote no SIGMARINGA (geoprocessamento da Prefeitura)
+
+**SIGMARINGA:** https://geoproc.maringa.pr.gov.br:8800/SIGMARINGA/ -- portal de geoprocessamento onde a Prefeitura publica os dados de terrenos e de uso do solo. É a fonte indicada para os **parâmetros por zona** (coeficiente, taxa de ocupação, altura, afastamentos, permeabilidade) quando os Anexos da LC 1.468/2024 não estiverem à mão.
+
+Como usar no projeto:
+1. Localize o lote pelo endereço, pela inscrição imobiliária (cadastro) ou pela quadra e data.
+2. Leia a **zona, o setor e o eixo** incidentes e confira se há sobreposição com fundo de vale (ZP1/ZPE-FV), ZEIS ou SPA.
+3. Anote os dados do lote: área, testada e confrontações. Compare-os com o lote mínimo e com os parâmetros da zona.
+4. Registre a data da consulta e guarde a impressão ou captura no memorial. Em caso de divergência, **vale o texto da lei e o Anexo consolidado**. Confirme com a Secretaria de Planejamento ou com a Consulta Prévia de Viabilidade.
+
+> Limite desta referência: o servidor do SIGMARINGA (porta 8800) não respondeu ao acesso automatizado em dez/2026. Os nomes exatos das camadas e consultas não foram listados aqui para não inventar. Ao usar o portal, prefira as camadas oficiais de zoneamento da LC 1.468/2024 e de lotes/cadastro.
+
 ## 4. Parcelamento do Solo -- LC nº 889, de 27/07/2011
 
 - Substituiu a LC 334/1999. **Vigente**, com revogações parciais (LC 920/2012, LC 1.341/2022) e diversas alterações, a última pela LC 1.533/2026 (compilação vigente desde 16/06/2026).
@@ -188,12 +200,13 @@ Outras NPTs frequentes: NPT 003 (terminologia), NPT 007 (isolamento de risco), N
 
 ## 7. Fluxo de projeto em Maringá
 
-1. Consultar a zona, o setor e o eixo do lote (LC 1.468/2024, Anexos I e II) e se há outorga onerosa de altura (Setor de Densificação; LC 1.473/2024).
+1. Consultar a zona, o setor e o eixo do lote no **SIGMARINGA** (Seção 3.3) e conferir com a LC 1.468/2024, Anexos I e II, e se há outorga onerosa de altura (Setor de Densificação; LC 1.473/2024).
 2. Verificar fundo de vale (faixas de 30 m e raio de 50 m em nascentes), ZEIS e o SPA/DECEA.
 3. Aplicar o Código de Edificações (LC 1.045/2016) e as NRMs: afastamentos, chanfro, 10% permeável e vagas (NRM E-10003).
 4. Dimensionar acessibilidade (NBR 9050) e desempenho (NBR 15575), já que o código remete às NBRs.
 5. Classificar o risco no CBMPR (NPA 001 v3) e projetar as medidas do CSCIP 2026/NPTs (saídas pela NPT 011).
-6. Licenciamento municipal (alvará e certificado de conclusão) + CLECB/CVCB (edificação) e CLCB (empresa) do CBMPR.
+6. Se a atividade for de interesse à saúde (clínica, alimentação, farmácia etc.), aprovar o PBA na vigilância sanitária **antes** do alvará e depois obter a licença sanitária -- ver `vigilancia-sanitaria.md`.
+7. Licenciamento municipal (alvará e certificado de conclusão) + CLECB/CVCB (edificação) e CLCB (empresa) do CBMPR.
 
 ## 8. Fontes (abertas em dez/2026)
 
@@ -202,6 +215,8 @@ Outras NPTs frequentes: NPT 003 (terminologia), NPT 007 (isolamento de risco), N
 - Mapa de uso e ocupação com alterações (nov/2025): https://storage.maringa.pr.gov.br/geo/mapas/7366012_anexo_lc_1468_2024_uso_e_ocupacao_do_solo_mapa_cons_202.pdf
 - LC 1.424/2024 consolidada: https://storage.maringa.pr.gov.br/geo/leis/lu_02_lc_1424_2024_plano_diretor_consolidada_2026_07_28.pdf
 - LC 1.045/2016 consolidada: https://storage.maringa.pr.gov.br/geo/leis/lc-10452016-codigo-de-edificacoes-e-posturas-basicas-lei-consolidadanoo.pdf
+
+**SIGMARINGA (geoprocessamento):** https://geoproc.maringa.pr.gov.br:8800/SIGMARINGA/
 
 **SAPL Câmara Municipal de Maringá:** LC 1.424/2024 https://sapl.cmm.pr.gov.br/norma/14625 · LC 1.468/2024 https://sapl.cmm.pr.gov.br/norma/14775 (texto atual https://sapl.cmm.pr.gov.br/ta/946/text) · LC 889/2011 https://sapl.cmm.pr.gov.br/norma/11040 · LC 1.045/2016 https://sapl.cmm.pr.gov.br/ta/130/text · NRM vagas https://sapl.cmm.pr.gov.br/ta/1534/text · LC 1.473/2024 https://sapl.cmm.pr.gov.br/norma/14820 · LC 1.476/2024 https://sapl.cmm.pr.gov.br/norma/14808
 

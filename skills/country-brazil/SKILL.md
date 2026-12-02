@@ -396,6 +396,7 @@ Normas associadas: **ABNT NBR 16537** (sinalização tátil no piso), **NBR 1559
 | Qualidade do ar interior | Resolução ANVISA RE 9/2003 (padrões referenciais) |
 | Elevadores | Série ABNT NBR 16858 (partes 1 e 2 com errata 2025) |
 | Estabelecimentos de saúde | **ANVISA RDC 50/2002** (programação físico-funcional, dimensões, instalações) + ABNT NBR 7256 (ventilação/ar em EAS) |
+| Vigilância sanitária (alimentação, farmácias, serviços de saúde) | RDC 63/2011, RDC 222/2018 (resíduos), RDC 216/2004, RDC 275/2002, RDC 44/2009 + códigos estaduais/municipais e aprovação de PBA -- ver `references/vigilancia-sanitaria.md` |
 | Segurança e saúde em instalações elétricas | NR-10 |
 
 ---
@@ -505,4 +506,4 @@ Confirmadas por boletins de normas da CBIC/ABNT e fontes oficiais: NBR 9077:2025
 
 ---
 
-*Cross-references: carregue `building-codes` para estrutura geral de códigos (Brasil não adota IBC nem Eurocódigos, mas as NBRs estruturais seguem a filosofia de estados-limites); `fire-life-safety` para princípios gerais sobrepostos às ITs estaduais; `accessibility-design` para o quadro global e depois NBR 9050; `building-sustainability` para comparar LEED/AQUA-HQE/PBE Edifica; `building-envelope` para NBR 15575-4/-5 e NBR 15220; `structural-systems` para NBR 6118/8800/7190; `acoustic-design` para NBR 10151/10152/15575; `daylighting-design` para NBR 15215; `building-services` para NBR 5410/5626/16401; `construction-documentation` para NBR 16636/6492. Índice completo de normas em `references/nbr-index.md`; legislação de Maringá (PR) e do CBMPR em `references/maringa-pr.md`.*
+*Cross-references: carregue `building-codes` para estrutura geral de códigos (Brasil não adota IBC nem Eurocódigos, mas as NBRs estruturais seguem a filosofia de estados-limites); `fire-life-safety` para princípios gerais sobrepostos às ITs estaduais; `accessibility-design` para o quadro global e depois NBR 9050; `building-sustainability` para comparar LEED/AQUA-HQE/PBE Edifica; `building-envelope` para NBR 15575-4/-5 e NBR 15220; `structural-systems` para NBR 6118/8800/7190; `acoustic-design` para NBR 10151/10152/15575; `daylighting-design` para NBR 15215; `building-services` para NBR 5410/5626/16401; `construction-documentation` para NBR 16636/6492. Índice completo de normas em `references/nbr-index.md`; legislação de Maringá (PR) e do CBMPR em `references/maringa-pr.md`; vigilância sanitária (ANVISA, SESA-PR, Maringá) em `references/vigilancia-sanitaria.md`.*

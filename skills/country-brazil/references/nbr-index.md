@@ -32,6 +32,12 @@
 | IN SLTI/MP nº 2/2014 | ENCE classe A em edificações públicas federais |
 | Portaria Inmetro 309/2022 | PBE Edifica -- INI-C e INI-R |
 | ANVISA RDC 50/2002 | Projetos de estabelecimentos assistenciais de saúde (Obr.) |
+| ANVISA RDC 63/2011 | Boas práticas de funcionamento de serviços de saúde; PBA aprovado (art. 34) |
+| ANVISA RDC 222/2018 | Resíduos de serviços de saúde; abrigos temporário e externo (arts. 29-36) |
+| ANVISA RDC 216/2004 | Boas práticas em serviços de alimentação; edificação item 4.1 |
+| ANVISA RDC 275/2002 | Checklist de BPF para indústria de alimentos (Anexo II, item 1) |
+| ANVISA RDC 44/2009 | Boas práticas em farmácias e drogarias; infraestrutura (arts. 5-16) |
+| PR -- Lei 13.331/2001 + Decreto 5.711/2002; Res. SESA 1.034/2020 e 1.891/2024 | Código de Saúde do PR, licenciamento por risco e aprovação de PBA (ver `vigilancia-sanitaria.md`) |
 | ANVISA RE 9/2003 | Qualidade do ar interior em ambientes climatizados |
 | NR-8, NR-10, NR-12, NR-17, NR-18, NR-23, NR-24, NR-35 | Segurança e saúde no trabalho (Obr.) |
 
